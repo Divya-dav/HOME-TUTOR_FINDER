@@ -1,0 +1,20 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Home Tutor Finder Frontend",
+  "main": "script.js",
+  "homepage": "https://<your-username>.github.io/<your-repo-name>/",
+  "scripts": {
+    "dev": "live-server --port=5500 --open=./index.html",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d .",
+    "build": "echo \"No build step for static HTML. Deploying root folder.\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "gh-pages": "^6.1.1"
+  }
+}
